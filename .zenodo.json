@@ -1,0 +1,19 @@
+{
+  "title": "Pure Lean 4 Formal Resolution of HLTH-20593: Long-Term Immunogenicity of Measles Vaccine in the Vaccination Era",
+  "description": "Standalone zero-import Lean 4.36.0 formalization of HLTH-20593 (Gallone, Germinario, Larocca, & Tafuri, Human Vaccines & Immunotherapeutics 2017, doi:10.1080/21645515.2016.1227519): waning herd-immunity thresholds, booster seroconversion recovery, primary vs secondary vaccine failure decomposition, and cohort seroprevalence aggregation.",
+  "upload_type": "software",
+  "license": "MIT",
+  "creators": [
+    {
+      "name": "sntntHb"
+    }
+  ],
+  "keywords": [
+    "Lean 4",
+    "formal verification",
+    "measles vaccine",
+    "immunogenicity",
+    "public health",
+    "HLTH-20593"
+  ]
+}

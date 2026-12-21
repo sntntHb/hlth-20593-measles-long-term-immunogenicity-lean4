@@ -1,6 +1,6 @@
 # HLTH-20593: Formal Waning-Immunity & Booster Theory for Measles Vaccination (Lean 4)
 
-[![Verify Lean 4](https://github.com/sntntHb/hlth-20593-measles-long-term-immunogenicity-lean4/actions/workflows/verify-lean4.yml/badge.svg)](https://github.com/sntntHb/hlth-20593-measles-long-term-immunogenicity-lean4/actions/workflows/verify-lean4.yml)
+[![Verify Lean 4](https://github.com/sntntHb/hlth-20593-measles-long-term-immunogenicity-lean4/actions/workflows/verify-lean4.yml/badge.svg)](https://github.com/sntntHb/hlth-20593-measles-long-term-immunogenicity-lean4/actions/workflows/verify-lean4.yml) [![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.25485929.svg)](https://doi.org/10.5281/zenodo.25485929)
 
 Machine-checked, standalone **Lean 4** (`leanprover/lean4:v4.36.0`, zero external dependencies, `Init`-only) formalization addressing **HLTH-20593** (Maria Serena Gallone, Cinzia Germinario, Angela M. V. Larocca, and Silvio Tafuri, *"Long time immunogenicity of measles vaccine in the vaccination era: An open question"*, *Human Vaccines & Immunotherapeutics*, 2017, `doi:10.1080/21645515.2016.1227519`).
 
@@ -16,3 +16,7 @@ Machine-checked, standalone **Lean 4** (`leanprover/lean4:v4.36.0`, zero externa
 lean -o MeaslesLongTermImmunogenicityResolution.olean MeaslesLongTermImmunogenicityResolution.lean
 python3 verify_all.py
 ```
+
+## Citation & Permanent Archive
+- **Zenodo Version DOI (`v1.0.0`):** [`10.5281/zenodo.25485929`](https://doi.org/10.5281/zenodo.25485929)
+- **Zenodo Concept DOI (all versions):** [`10.5281/zenodo.25485928`](https://doi.org/10.5281/zenodo.25485928)

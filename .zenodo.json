@@ -1,11 +1,11 @@
 {
-  "title": "Pure Lean 4 Formal Resolution of HLTH-20593: Long-Term Immunogenicity of Measles Vaccine in the Vaccination Era",
-  "description": "Standalone zero-import Lean 4.36.0 formalization of HLTH-20593 (Gallone, Germinario, Larocca, & Tafuri, Human Vaccines & Immunotherapeutics 2017, doi:10.1080/21645515.2016.1227519): waning herd-immunity thresholds, booster seroconversion recovery, primary vs secondary vaccine failure decomposition, and cohort seroprevalence aggregation.",
+  "title": "Lean 4 Elementary Ordered-Field Quantitative Model Inspired by HLTH-20593: Long-Term Immunogenicity of Measles Vaccine in the Vaccination Era",
+  "description": "<p>This repository provides an elementary Lean 4 ordered-field quantitative accounting template inspired by <strong>HLTH-20593</strong> (Maria Serena Gallone, Cinzia Germinario, Angela M. V. Larocca, and Silvio Tafuri, <em>Long time immunogenicity of measles vaccine in the vaccination era: An open question</em>, <em>Human Vaccines &amp; Immunotherapeutics</em>, 2017, DOI: 10.1080/21645515.2016.1227519), illustrating basic algebraic and monotonicity relationships applied to terminology from <strong>Long-Term Immunogenicity of Measles Vaccine in the Vaccination Era</strong>. Scope note: these theorems are elementary algebraic identities and monotonicity properties over an arbitrary ordered field and do not resolve the underlying clinical, empirical, or public-health open questions discussed in the cited paper.</p><p>Over an arbitrary ordered field <code>K</code>, 4 main theorems are proved: (1) <code>measles_herd_immunity_waning_threshold</code> (measles herd immunity waning threshold) establishes <code>measlesReff R0 p e1 − measlesReff R0 p e0 = R0 · p · (e0 − e1) ∧ measlesReff R0 p e0 &lt; measlesReff R0 p e1 ∧ (measlesReff R0 p e0 &lt; 1 ↔ (R0 − 1) / R0 &lt; p · e0)</code>; (2) <code>booster_dose_seroconversion_recovery</code> (booster dose seroconversion recovery) establishes <code>let ePost</code>; (3) <code>primary_vs_secondary_failure_decomposition</code> (primary vs secondary failure decomposition) establishes <code>1 − (1 − f1) · (1 − f2) = f1 + f2 − f1 · f2 ∧ 1 − (1 − f1) · (1 − f2) &lt; f1 + f2 ∧ f1 &lt; 1 − (1 − f1) · (1 − f2)</code>; (4) <code>age_cohort_seroprevalence_aggregate</code> proves that across <code>n</code> weighted strata (<code>N(i) ≥ 0</code>, <code>∑ N(i) &gt; 0</code>), uniform per-stratum gains strictly raise the weighted aggregate (<code>finSum (fun i =&gt; N i · e0 i) &lt; finSum (fun i =&gt; N i · e1 i)</code>). A concrete exact-rational witness <code>measles_waning_booster_witness</code> over <code>RatQ</code> verifies <code>R0 = 15, p = 19/20, e = 9/10, r = 9/10, ePost = e + (1 − e)·r</code> satisfying <code>(1 : RatQ) &lt; measlesReff R0 p e ∧ measlesReff R0 p ePost &lt; (1 : RatQ)</code>.</p><p>All proofs are machine-checked in <code>MeaslesLongTermImmunogenicityResolution.lean</code> (1,222 lines) using standalone, zero-import (<code>Init</code>-only) Lean 4 (<code>v4.36.0</code>) with zero <code>sorry</code>/<code>admit</code>/custom axioms (standard axioms <code>[propext, Classical.choice, Quot.sound]</code> only), cross-checked by an independent exact-rational Python verification suite (<code>verify_all.py</code>) and GitHub Actions CI. Source repository: https://github.com/sntntHb/hlth-20593-measles-long-term-immunogenicity-lean4.</p>",
   "upload_type": "software",
   "license": "MIT",
   "creators": [
     {
-      "name": "sntntHb"
+      "name": "Takeyama, Keito"
     }
   ],
   "keywords": [
@@ -15,5 +15,12 @@
     "immunogenicity",
     "public health",
     "HLTH-20593"
+  ],
+  "related_identifiers": [
+    {
+      "identifier": "10.1080/21645515.2016.1227519",
+      "relation": "references",
+      "scheme": "doi"
+    }
   ]
 }
